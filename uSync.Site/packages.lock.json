@@ -75,15 +75,15 @@
       },
       "uSync": {
         "type": "Direct",
-        "requested": "[17.5.1, )",
-        "resolved": "17.5.1",
-        "contentHash": "eLrlSMm0Ua7YeSS9jH/dgj6sxZQt7zsLwKFSt6U5HRfjMWVJiy+MGaxVK7nCN1gvwxWR6OwKliriNfOPiDCC9g==",
+        "requested": "[17.6.4, )",
+        "resolved": "17.6.4",
+        "contentHash": "ooyuEbd3EttqMiVLYPjtCSFACMrTqZ4JP2JTKC+cFbUk3h4aTJOzEImQFUoxRfPASfCjevylGSn0FqV9907PaQ==",
         "dependencies": {
-          "uSync.BackOffice": "17.5.1",
-          "uSync.BackOffice.Targets": "17.5.1",
-          "uSync.Backoffice.Management.Api": "17.5.1",
-          "uSync.Backoffice.Management.Client": "17.5.1",
-          "uSync.History": "17.5.1"
+          "uSync.BackOffice": "17.6.4",
+          "uSync.BackOffice.Targets": "17.6.4",
+          "uSync.Backoffice.Management.Api": "17.6.4",
+          "uSync.Backoffice.Management.Client": "17.6.4",
+          "uSync.History": "17.6.4"
         }
       },
       "Asp.Versioning.Abstractions": {
@@ -202,16 +202,16 @@
       },
       "LibGit2Sharp": {
         "type": "Transitive",
-        "resolved": "0.31.0",
-        "contentHash": "b3+UfV7LjKMjAHWwl7VawejiOv2gJIC6dTCA/S0puLTHACAA/Oeb5JJmWUQMeyH/T/WR/LaIK8bk2RbdFnrZvg==",
+        "resolved": "0.32.0",
+        "contentHash": "BL3eMVRnkWWS9zbz6n0H+iDVJ9ZK7hDeiuASnHlsFvwZYTJtDuBFRRVIaH//s4VlF0baOGvCeenXbobE1JLLiQ==",
         "dependencies": {
-          "LibGit2Sharp.NativeBinaries": "[2.0.323]"
+          "LibGit2Sharp.NativeBinaries": "[2.0.324]"
         }
       },
       "LibGit2Sharp.NativeBinaries": {
         "type": "Transitive",
-        "resolved": "2.0.323",
-        "contentHash": "Kg+fJGWhGj5qRXG0Ilj4ddhuodGXZg57yhfX6OVUDR0M2DKg/UR42/d74+qv5l1qotc1qJilo/ho7xQnULP6yA=="
+        "resolved": "2.0.324",
+        "contentHash": "5YZVGNuO9nYFQfzRQGPGY9fdpSsABwlF2jSaZ7ydxCfjvt5Krbj/eHbXkvvgAQzp4lkjvgDrlAuuI4KTmqhDlA=="
       },
       "Lucene.Net": {
         "type": "Transitive",
@@ -1796,65 +1796,71 @@
       },
       "uSync.BackOffice": {
         "type": "Transitive",
-        "resolved": "17.5.1",
-        "contentHash": "lgIw2x4dXfuIYsTppbf9u3vcgLeRy6LmU6v3wKEhvGK3GP3UI2c8rPtSWwjS6osrBwguWzDLDptjgKwhud6W+Q==",
+        "resolved": "17.6.4",
+        "contentHash": "ZgHUatQ9eGnSxJprx6HGhOCgcycMPWZdzRhkJqAuavjfYzrrF79B3tLP21MU3thME8nlDxiyfkoJthzbQZASPA==",
         "dependencies": {
-          "uSync.Community.Contrib": "17.5.1",
-          "uSync.Core": "17.5.1"
+          "uSync.Community.Contrib": "17.6.4",
+          "uSync.Core": "17.6.4",
+          "uSync.FolderChecks": "17.6.4"
         }
       },
       "uSync.Backoffice.Management.Api": {
         "type": "Transitive",
-        "resolved": "17.5.1",
-        "contentHash": "bBgaagDbdmtYpvhkFIk2uCpm530isUl7zAqAEyvSeRT9yNSnvYBeVTNQ1sYdDlA8yNeZFwmOE261WM6MW8DXdg==",
+        "resolved": "17.6.4",
+        "contentHash": "0JuZIGqsk4SNLTp0vbm4IF3xJ92/KuqtF+TB40iHi5Bar9aKD0/sAhN+KEwW70dNLalZWt3pUazMAQn6kETsxQ==",
         "dependencies": {
           "Umbraco.Cms.Api.Management": "17.3.0",
-          "uSync.BackOffice": "17.5.1"
+          "uSync.BackOffice": "17.6.4"
         }
       },
       "uSync.Backoffice.Management.Client": {
         "type": "Transitive",
-        "resolved": "17.5.1",
-        "contentHash": "e1KiGZPFb+ktrVNDBFPCJFgzZoVDQ0jjCDcZKTF+aI1EaXb4ihkP8ZebYyweqk3ymZOSwBhUAa16rpSllv+Z5w==",
+        "resolved": "17.6.4",
+        "contentHash": "A1EKM1LHBnYWClS5fBlvS1+XVmCAchwpFWV5rZ1J0eAmYqQof0XtsBEblgu7foCOzPyX2UejoR/4K0ap/aXB2A==",
         "dependencies": {
-          "uSync.BackOffice": "17.5.1"
+          "uSync.BackOffice": "17.6.4"
         }
       },
       "uSync.BackOffice.Targets": {
         "type": "Transitive",
-        "resolved": "17.5.1",
-        "contentHash": "bri7/plaaDllAFOlG+YSRRgHMbGptaaXkyhr6ovsph98Xp2AJmV3UD8NgG4QCHTEf+As+PHVDDXJev0TshlYiQ=="
+        "resolved": "17.6.4",
+        "contentHash": "NZ5rgMCuOELLbfS0Goz9ro/NzMLFiDMo01uJeRsmG/DPa4t7Gn3SWOxJjmgf+oK+9aM/IpP3Bk1hDurQBx7OPA=="
       },
       "uSync.Community.Contrib": {
         "type": "Transitive",
-        "resolved": "17.5.1",
-        "contentHash": "T9PqhrP7nON0pvwE4lLqgpWXzRUiwJjHz9+VIKV9R8XPP9dlJO0JxP/pGJ10rtAUcCghuNJRIvqOoB3CcQPIHQ==",
+        "resolved": "17.6.4",
+        "contentHash": "RKhRSKyw6vuq/RNonhGjB+jP6Ld5njE1L/tfyJgx4vMreQlH/y56swVP72XvJnk+s0OaWOdyv3wc4g6AprE8nQ==",
         "dependencies": {
-          "uSync.Core": "17.5.1"
+          "uSync.Core": "17.6.4"
         }
       },
       "uSync.Core": {
         "type": "Transitive",
-        "resolved": "17.5.1",
-        "contentHash": "cGWRoOfMLXz8PR1m114v4PB3+zc31kCfSf7xktrNR6V/otFBiTBr/VE9a1NkxLXGr1RNzbaCEYwANn6xMnBfYQ==",
+        "resolved": "17.6.4",
+        "contentHash": "oelB7K6SaHjEB8C+PRNI27WPfNLm55EsFO63bnyNK+0ggypNrhhoEayt65NeennoE/CgCFghKQKxo9+KaOx5xg==",
         "dependencies": {
           "Umbraco.Cms.Api.Management": "17.3.0",
           "Umbraco.Cms.Web.Website": "17.3.0"
         }
       },
+      "uSync.FolderChecks": {
+        "type": "Transitive",
+        "resolved": "17.6.4",
+        "contentHash": "2FDsZn1bCOdXEmaMfnb/n5GDMfxMQhbWG7US2fe+9YLPQECK2AGB9k/MQwOFrb6nc9aiQOuhbEt3fN7Hb/w1QQ=="
+      },
       "uSync.History": {
         "type": "Transitive",
-        "resolved": "17.5.1",
-        "contentHash": "LjMtYAI4kXvC4AS5phpl1iGnkqqP/kuAJxUiHruaWhZAJtEdh2lUZlvyYiqoguyB7DYdOLUrRxcpfBI9yj+NLw==",
+        "resolved": "17.6.4",
+        "contentHash": "S5ovO9E77dKEkp9zCzzOhRrRG6Ym1yKD3qVNTInumrXH9cXNC0ZDxjGw1JZkhraEcEHxZ4S4c4lJhRen/1WFmQ==",
         "dependencies": {
-          "uSync.BackOffice": "17.5.1",
-          "uSync.Backoffice.Management.Api": "17.5.1"
+          "uSync.BackOffice": "17.6.4",
+          "uSync.Backoffice.Management.Api": "17.6.4"
         }
       },
       "usync.treebranch": {
         "type": "Project",
         "dependencies": {
-          "LibGit2Sharp": "[0.31.0, )",
+          "LibGit2Sharp": "[0.32.0, )",
           "Umbraco.Cms.Api.Management": "[17.3.0, )",
           "Umbraco.Cms.Persistence.SqlServer": "[17.3.0, )",
           "Umbraco.Cms.Persistence.Sqlite": "[17.3.0, )",
